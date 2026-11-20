@@ -21,6 +21,8 @@ from .report import build_report, iter_ranking_lines
 from .schemas import AnalyticsReport, GroupSummary
 from .visualization import bar_chart, trend_chart
 
+import utils.transport
+import utils.session
 __all__ = ["build_parser", "main", "render_summary"]
 
 DEFAULT_OUTPUT = Path("reports") / "report.json"
